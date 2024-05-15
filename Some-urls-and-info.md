@@ -8,6 +8,54 @@ https://web.archive.org/web/20190406030526mp_/https://forum.facepunch.com/gmodgd
 
 https://web.archive.org/web/20220827063712/https://forum.facepunch.com/c/gmod/9
 
+# What the original experience looks like to me
+
+https://www.youtube.com/watch?v=PTR4Ok2asj4&ab_channel=Kinhoshi
+
+https://www.youtube.com/watch?v=Ox0OEig2pDk&ab_channel=Ok
+
+https://www.youtube.com/watch?v=VCgS9MyES0E&ab_channel=lolh4xh4x
+
+https://www.youtube.com/watch?v=Jg_3ZaMkm4A&ab_channel=Nyaos
+
+https://www.youtube.com/watch?v=YFqW7jaz8FY&ab_channel=Nyaos
+
+https://www.youtube.com/watch?v=UZZLCenbhlE&ab_channel=JUBBEJUB
+
+https://www.youtube.com/watch?v=Tb6ufUyUZ7o&ab_channel=jontecool99
+
+https://www.youtube.com/watch?v=lyESGn1483k&ab_channel=darkfippy
+
+https://www.youtube.com/watch?v=2k7PdbklYTI&ab_channel=%EC%8A%AC%EB%A1%AF%ED%82%B9%EC%8A%A4%EB%A7%A8130
+
+https://www.youtube.com/watch?v=pGAV6IkpS5o&ab_channel=vipersrules
+
+https://www.youtube.com/watch?v=lZOGcN0r628&ab_channel=Zincoshine
+
+https://www.youtube.com/watch?v=4a9_Xfi_6dk&ab_channel=Zincoshine
+
+https://www.youtube.com/watch?v=VAnSfyDSats&ab_channel=D0S32
+
+https://www.youtube.com/watch?v=VEh35grgVhE&ab_channel=1337SENATOR
+
+https://www.youtube.com/watch?v=RoNyUvMMGOo&ab_channel=graham1002
+
+https://www.youtube.com/watch?v=vdNbDM8he2E&ab_channel=MarcStipsits
+
+https://www.youtube.com/watch?v=RN-5MFhN99s&ab_channel=MonteKristoJung
+
+https://www.youtube.com/watch?v=a-fIJRMEDlg&ab_channel=Vixtro
+
+https://www.youtube.com/watch?v=vwH-2ncTUOc&ab_channel=CorbyMans
+
+https://www.youtube.com/watch?v=cZxBcX-qUzE&ab_channel=Brandon
+
+https://www.youtube.com/watch?v=cbEGY4bJXUk&t=41s&ab_channel=Lebofly
+
+https://www.youtube.com/watch?v=Ekm5PaEDcJw&ab_channel=CMastaC
+
+https://www.youtube.com/watch?v=wk1MFrV-oqw&ab_channel=Hekatia
+
 # v1.11
 
 https://web.archive.org/web/20090725120555/http://www.garrysmod.org/downloads/?a=view&id=34094
