@@ -1,3 +1,10 @@
+# My files
+
+MOHAA2002 (Soldier) provided almost all the files for this project, including the ZS v1.1 zip:
+
+https://github.com/MOHAA2002/zombiesurvival-archive
+https://github.com/MOHAA2002/zombiesurvival-map-archive-update
+
 # Search - First day
 
 @therealsoldier I think the zip you sent me is actually v1.11 and not v1.10.
