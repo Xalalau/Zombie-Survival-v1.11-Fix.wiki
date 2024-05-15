@@ -31,27 +31,31 @@ Current Version: 1.11
 ```
 
 3rd bug (Matches ``* Fixed poison headcrab having an error when hitting people.``):
-![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ae8f094a-f4ed-4cd1-9e92-13d07ed96a2e)
 
+![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ae8f094a-f4ed-4cd1-9e92-13d07ed96a2e)
 
 But my init.lua line 53 looks fine to me... When I was trying to find this error, I ended up fixing this other one and thinking I had followed the log correctly:
 ``weapons/weapon_zs_poisonheadcrab/init.lua:72: attempt to perform arithmetic on global 'damage' (a nil value)``
 And by that I mean, when I attack another player with the poison headcrab (leaping) no more errors occur. I guarantee that my line 53 is executed and ok.
 
 2nd bug (Matches ``* Fixed Crossbow not firing.``):
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/d22a1f1b-642f-45ce-be39-c7c027e0999d)
 
 Then again my crossbow works perfectly for me.
 
 Finally, the 1st bug also supports my theory (Matches ``* Fixed a client-side error that would show up when the round ended.``):
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/eb7203b1-59b3-4bbe-b9ea-c638d2e63640)
 
 The line ``timer.Simple(INTERMISSION_TIME * 0.4, gmod.BroadcastLua, "OpenVoteMenu()")`` broadcasts a client function call during intermission, which will generate clientside errors due to the menu being an unreleased addon.
 
 Well, I can find this line commented in v1.05 Fix (is this part of the fix after all?) and the menu doesn't actually exist in the code.
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/fd2f26e1-adb3-4cb8-a8eb-f3aa8fa46da6)
 
 But the line doesn't exist in my newer branch... It's already deleted (fixed):
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/17ba7912-d24e-4c07-94e6-02f3e9b1f304)
 
 I believe this line existed in the real v1.10 and that you already had v1.11 this whole time! What do you think? This would explain why I'm having so much difficulty reproducing the errors.
@@ -77,10 +81,12 @@ https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/sh
 ```
 
 So no file can be older than 03/10/2008 (and 03/17/2008, of course). But:
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ad11ff62-f2e6-478b-b762-842bb0fe0475)
 
 I carefully looked at the date of each file and the newest ones are right between 03/10/2008 and 03/17/2008
 And guess what? This guy is not updated: 
+
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/cddc1f68-3f0b-4848-ad66-63a1de9fc040)
 
 So JetBoom forgot to change the version number.
