@@ -34,14 +34,14 @@ Current Version: 1.11
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ae8f094a-f4ed-4cd1-9e92-13d07ed96a2e)
 
 
-But this line looks fine to me... I actually fixed
+But my init.lua line 53 looks fine to me... When I was trying to find this error, I ended up fixing this other one and thinking I had followed the log correctly:
 ``weapons/weapon_zs_poisonheadcrab/init.lua:72: attempt to perform arithmetic on global 'damage' (a nil value)``
-in my repository, which is a totally different error. ~ And by that I mean, when I attack another player with the poison headcrab (leaping) no more errors occur. I guarantee that my line 53 is executed.
+And by that I mean, when I attack another player with the poison headcrab (leaping) no more errors occur. I guarantee that my line 53 is executed and ok.
 
 2nd bug (Matches ``* Fixed Crossbow not firing.``):
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/d22a1f1b-642f-45ce-be39-c7c027e0999d)
 
-Then again the crossbow works perfectly for me.
+Then again my crossbow works perfectly for me.
 
 Finally, the 1st bug also supports my theory (Matches ``* Fixed a client-side error that would show up when the round ended.``):
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/eb7203b1-59b3-4bbe-b9ea-c638d2e63640)
