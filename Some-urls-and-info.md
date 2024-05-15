@@ -56,6 +56,28 @@ https://www.youtube.com/watch?v=Ekm5PaEDcJw&ab_channel=CMastaC
 
 https://www.youtube.com/watch?v=wk1MFrV-oqw&ab_channel=Hekatia
 
+# Cool remake
+
+https://github.com/MrGreenGaming/ZombieSurvival/tree/af5bb3398334c2c46f0367756b2c4dba831622a9
+
+https://forums.mrgreengaming.com/topic/23085-introducing-zombie-survival-redeemed-edition/
+
+# Some official dead urls
+
+Facepunch Thread v1.11-: https://web.archive.org/web/20090326033526/http://www.facepunch.com/showthread.php?s=1dee9e9a0edc4339cfc67ae2728e914f&t=305020
+
+FP Thread 2.00+: http://facepunch.com/showthread.php?t=1160198
+
+SVN: svn://noxiousnet.com/trunk/public/gmod13/zombiesurvival
+
+Forum: http://www.noxiousnet.com/forums/index.php?board=43.0
+
+Download URL: http://heavy.noxiousnet.com/downloadurl/
+
+# Extra GMod 9 ZS:
+
+https://gm9.frag-net.com/index.php?dir=
+
 # v1.11
 
 https://web.archive.org/web/20090725120555/http://www.garrysmod.org/downloads/?a=view&id=34094
