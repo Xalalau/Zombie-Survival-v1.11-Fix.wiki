@@ -14,7 +14,7 @@ Special thanks to Yushe, who also had access to all of this and maintains a fixe
 
 Look at this: https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45
 
-It's the official v1.11 announcement, where JetBoom says this version will fix "all of the above bugs" in his post. If we take a look at the posts above his, they are exactly what the changelog describes as having changed. His post:
+It's the official v1.11 announcement, where JetBoom says in his post this version will fix "all of the above bugs". If we take a look at the posts above his, they are exactly what the changelog describes as having changed. His post:
 
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/524bd38f-4232-4d38-a345-fbec6d57748c)
 
