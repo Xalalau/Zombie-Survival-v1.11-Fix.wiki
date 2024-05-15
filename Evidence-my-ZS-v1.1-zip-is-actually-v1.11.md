@@ -14,8 +14,11 @@ Special thanks to Yushe, who also had access to all of this and maintains a fixe
 
 Look at this: https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45
 
-The official v1.11 announcement, where JetBoom says this version will fix "all of the above bugs" in his post. If we take a look at the posts above his, they are exactly what the changelog describes as having changed.
+The official v1.11 announcement, where JetBoom says this version will fix "all of the above bugs" in his post. If we take a look at the posts above his, they are exactly what the changelog describes as having changed. His post:
 
+![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/524bd38f-4232-4d38-a345-fbec6d57748c)
+
+Changelog:
 ```
 Current Version: 1.11
 
@@ -27,9 +30,7 @@ Current Version: 1.11
 * Fixed a client-side error that would show up when the round ended.
 ```
 
-![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/524bd38f-4232-4d38-a345-fbec6d57748c)
-
-Now let's take a look at them...
+Now let's take a look at the reported issues...
 
 3rd bug (Matches ``* Fixed poison headcrab having an error when hitting people.``):
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ae8f094a-f4ed-4cd1-9e92-13d07ed96a2e)
