@@ -93,13 +93,13 @@ https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/sh
 
 # v1.10
 
+Released on [03/17/2008](https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45)
 
 https://web.archive.org/web/20080428080014/http://forums.facepunchstudios.com/showthread.php?t=305020&page=44
 
 # v1.08
 
-released on 09/19/2007
-
+Skipped
 
 slayer3032 gameplay https://www.youtube.com/watch?v=vxzgq4YNI80&ab_channel=Zincoshine
 
@@ -111,13 +111,15 @@ quoted by JetBoom as an ignored version https://web.archive.org/web/200804280800
 
 # v1.07
 
+released on [09/19/2007](https://web.archive.org/web/20071023150502/http://www.garrysmod.org/downloads/?a=view&id=21823) ([date calc](https://www.timeanddate.com/date/dateadded.html?d1=23&m1=10&y1=2007&type=sub&ay=&am=&aw=&ad=34&rec=))
+
 https://web.archive.org/web/20071023150502/http://www.garrysmod.org/downloads/?a=view&id=21823
 
 http://clanfr.eu/download/zombiesurvival1_07.zip https://web.archive.org/web/20080307041153/http://forums.facepunchstudios.com/showthread.php?t=305020&page=43 
 
 # v1.06
 
-it was eaten by v1.07
+Skipped
 
 https://web.archive.org/web/20090727164818/http://www.facepunch.com/showthread.php?t=305020&page=19
 
