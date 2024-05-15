@@ -119,7 +119,7 @@ http://clanfr.eu/download/zombiesurvival1_07.zip https://web.archive.org/web/200
 
 # v1.06
 
-Skipped
+> Skipped
 
 https://web.archive.org/web/20090727164818/http://www.facepunch.com/showthread.php?t=305020&page=19
 
