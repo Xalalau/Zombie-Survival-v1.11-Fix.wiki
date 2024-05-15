@@ -30,8 +30,6 @@ Current Version: 1.11
 * Fixed a client-side error that would show up when the round ended.
 ```
 
-Now let's take a look at the reported issues...
-
 3rd bug (Matches ``* Fixed poison headcrab having an error when hitting people.``):
 ![image](https://github.com/Xalalau/Zombie-Survival-v1.11-Fix/assets/5098527/ae8f094a-f4ed-4cd1-9e92-13d07ed96a2e)
 
