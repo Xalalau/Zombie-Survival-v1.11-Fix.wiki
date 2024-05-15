@@ -6,7 +6,7 @@ https://github.com/MOHAA2002/zombiesurvival-archive
 
 https://github.com/MOHAA2002/zombiesurvival-map-archive-update
 
-Special thanks to Yushe, who also had access to all of this and maintains a fixed and improved classic version of the ZS. Join ToxicGaming to play his version every weekend: https://discord.gg/mK2swJUZVf
+Special thanks to Yushe, who also had access to all of this and maintains a fixed and improved classic version of ZS. Join ToxicGaming to play his version every weekend: https://discord.gg/mK2swJUZVf
 
 # Search - First day
 
