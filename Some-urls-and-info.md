@@ -88,7 +88,7 @@ it was eaten by v1.07
 
 https://web.archive.org/web/20090727164818/http://www.facepunch.com/showthread.php?t=305020&page=19
 
-# 1.05
+# v1.05
 
 https://web.archive.org/web/20090727164752/http://www.facepunch.com/showthread.php?t=305020&page=14
 
