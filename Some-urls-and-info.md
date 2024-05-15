@@ -62,11 +62,15 @@ https://github.com/MrGreenGaming/ZombieSurvival/tree/af5bb3398334c2c46f0367756b2
 
 https://forums.mrgreengaming.com/topic/23085-introducing-zombie-survival-redeemed-edition/
 
-# Some official dead urls
+# Some official and mostly dead urls
+
+Github: https://github.com/JetBoom/zombiesurvival
 
 Facepunch Thread v1.11-: https://web.archive.org/web/20090326033526/http://www.facepunch.com/showthread.php?s=1dee9e9a0edc4339cfc67ae2728e914f&t=305020
 
-FP Thread 2.00+: http://facepunch.com/showthread.php?t=1160198
+FP Thread 2.00+: https://web.archive.org/web/20160629070757/https://facepunch.com/showthread.php?t=1160198
+
+Wiki: https://web.archive.org/web/20120227031444/http://heavy.noxiousnet.com/wiki/index.php?title=Zombie_Survival
 
 SVN: svn://noxiousnet.com/trunk/public/gmod13/zombiesurvival
 
