@@ -3,10 +3,10 @@
 MOHAA2002 (Soldier) provided almost all the files for this project, including the ZS v1.1 zip:
 
 https://github.com/MOHAA2002/zombiesurvival-archive
+
 https://github.com/MOHAA2002/zombiesurvival-map-archive-update
 
-Special thanks to Yushe, who also had access to all of this and maintains a fixed and improved classic version of the ZS.
-Join ToxicGaming to play his version every weekend: https://discord.gg/mK2swJUZVf
+Special thanks to Yushe, who also had access to all of this and maintains a fixed and improved classic version of the ZS. Join ToxicGaming to play his version every weekend: https://discord.gg/mK2swJUZVf
 
 # Search - First day
 
