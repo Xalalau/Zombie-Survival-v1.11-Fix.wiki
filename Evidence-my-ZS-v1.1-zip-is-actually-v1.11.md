@@ -74,7 +74,7 @@ v1.10 was released on 03/10/2008 (mm/dd/yyyy)
 https://web.archive.org/web/20080428080014/http://forums.facepunchstudios.com/showthread.php?t=305020&page=44
 ```
 
-v1.11 was released on on 03/17/2008 (mm/dd/yyyy)
+v1.11 was released on 03/17/2008 (mm/dd/yyyy)
 
 ```
 https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45
