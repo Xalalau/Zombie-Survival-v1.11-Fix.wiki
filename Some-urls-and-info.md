@@ -8,6 +8,20 @@ https://web.archive.org/web/20190406030526mp_/https://forum.facepunch.com/gmodgd
 
 https://web.archive.org/web/20220827063712/https://forum.facepunch.com/c/gmod/9
 
+# Original ZS files and gameplay
+
+By [Soldier](http://steamcommunity.com/profiles/76561198325469923):
+
+Builds https://github.com/MOHAA2002/zombiesurvival-archive
+
+Maps https://github.com/MOHAA2002/zombiesurvival-map-archive-update
+
+https://www.youtube.com/playlist?list=PLNhZJACsuqsA1am_ZEnn91YPY9DdZo6_F
+
+You can play Yushe's classic ZS version every weekend at ToxicGaming Discord server:
+
+https://discord.gg/mK2swJUZVf
+
 # What the original experience looks like to me
 
 https://www.youtube.com/watch?v=PTR4Ok2asj4&ab_channel=Kinhoshi
