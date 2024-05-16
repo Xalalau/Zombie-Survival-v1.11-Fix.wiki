@@ -139,6 +139,8 @@ https://web.archive.org/web/20090727164818/http://www.facepunch.com/showthread.p
 
 # v1.05
 
+> released on [06/05/2007](https://web.archive.org/web/20090727164752/http://www.facepunch.com/showthread.php?t=305020&page=14) (mm/dd/yyyy)
+
 https://web.archive.org/web/20090727164752/http://www.facepunch.com/showthread.php?t=305020&page=14
 
 https://web.archive.org/web/20070922052755/http://garrysmod.org/downloads/?a=view&id=13030
@@ -147,6 +149,8 @@ Fix https://freesteam.net/gmod/addonentry.php?fsid=65380
 
 # v1.04
 
+> released on [04/21/2007](https://web.archive.org/web/20090727164858/http://www.facepunch.com/showthread.php?t=305020&page=8) (mm/dd/yyyy)
+
 https://web.archive.org/web/20090727164858/http://www.facepunch.com/showthread.php?t=305020&page=8
 
 https://web.archive.org/web/20070508035017/http://www.garrysmod.org/downloads/?a=view&id=8907
@@ -154,6 +158,8 @@ https://web.archive.org/web/20070508035017/http://www.garrysmod.org/downloads/?a
 https://web.archive.org/web/20070502191549/http://www.garrysmod.org/downloads/?tag=zs
 
 # v1.03
+
+> released on [04/08/2007](https://web.archive.org/web/20090727164832/http://www.facepunch.com/showthread.php?t=305020&page=4) (mm/dd/yyyy)
 
 https://web.archive.org/web/20090727164853/http://www.facepunch.com/showthread.php?t=305020&page=7
 
