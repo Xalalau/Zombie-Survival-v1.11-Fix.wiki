@@ -98,7 +98,7 @@ https://gm9.frag-net.com/index.php?dir=
 
 # v1.11
 
-> Released on [03/10/2008](https://web.archive.org/web/20080428080014/http://forums.facepunchstudios.com/showthread.php?t=305020&page=44
+> Released on [03/17/2008](https://web.archive.org/web/20080428080014/http://forums.facepunchstudios.com/showthread.php?t=305020&page=44
 ) (mm/dd/yyyy)
 
 https://web.archive.org/web/20090725120555/http://www.garrysmod.org/downloads/?a=view&id=34094
@@ -107,7 +107,7 @@ https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/sh
 
 # v1.10
 
-> Released on [03/17/2008](https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45) (mm/dd/yyyy)
+> Released on [03/10/2008](https://web.archive.org/web/20080927081459/http://forums.facepunchstudios.com/showthread.php?t=305020&page=45) (mm/dd/yyyy)
 
 https://web.archive.org/web/20080428080014/http://forums.facepunchstudios.com/showthread.php?t=305020&page=44
 
